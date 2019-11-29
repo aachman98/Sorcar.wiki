@@ -2,6 +2,8 @@
 
 [[Getting started]]
 
+[[Tutorials]]
+
 [[Examples]]
 
 Nodes
