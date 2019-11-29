@@ -9,7 +9,7 @@
 Nodes
 <details><summary> [[ Component Operators ]] </summary>
 
-* [[ Add Edge/Face | Component Operators#add-edge-face ]]
+* [[ Add Edge/Face | Component Operators#add-edgeface ]]
 * [[ Average Normal | Component Operators#average-normal ]]
 * [[ Beauty Fill | Component Operators#beauty-fill ]]
 * [[ Bevel | Component Operators#bevel ]]
@@ -20,13 +20,13 @@ Nodes
 * [[ Decimate | Component Operators#decimate ]]
 * [[ Duplicate Component | Component Operators#duplicate-components ]]
 * [[ Extrude | Component Operators#extrude ]]
-* [[ Extrude Edges (Individually) | Component Operators#extrude-edges-(individually) ]]
-* [[ Extrude Faces (Individually) | Component Operators#extrude-faces-(individually) ]]
+* [[ Extrude Edges (Individually) | Component Operators#extrude-edges-individually ]]
+* [[ Extrude Faces (Individually) | Component Operators#extrude-faces-individually ]]
 * [[ Extrude Region | Component Operators#extrude-region ]]
-* [[ Extrude Vertices (Individually) | Component Operators#extrude-vertices-(individually) ]]
+* [[ Extrude Vertices (Individually) | Component Operators#extrude-vertices-individually ]]
 * [[ Fill Edge Loop | Component Operators#fill-edge-loop ]]
 * [[ Fill Grid | Component Operators#fill-grid ]]
-* [[ Fill Holes (By Sides) | Component Operators#fill-holes-(by-sides) ]]
+* [[ Fill Holes (By Sides) | Component Operators#fill-holes-by-sides ]]
 * [[ Flatten | Component Operators#flatten ]]
 * [[ Flip Normals | Component Operators#flip-normals ]]
 * [[ Inset | Component Operators#inset ]]
@@ -89,7 +89,7 @@ Nodes
 
 * [[ Begin For-Each Loop | Flow Control#begin-for-each-loop ]]
 * [[ Begin For Loop | Flow Control#begin-for-loop ]]
-* [[ Branch (If-Else) | Flow Control#branch-(if-else) ]]
+* [[ Branch (If-Else) | Flow Control#branch-if-else ]]
 * [[ End For-Each Loop | Flow Control#end-for-each-loop ]]
 * [[ End For Loop | Flow Control#end-for-loop ]]
 
@@ -104,7 +104,7 @@ Nodes
 * [[ Grid | Inputs#grid ]]
 * [[ Ico Sphere | Inputs#ico-sphere ]]
 * [[ Import FBX | Inputs#import-fbx ]]
-* [[ Monkey (Suzanne) | Inputs#monkey-(suzanne) ]]
+* [[ Monkey (Suzanne) | Inputs#monkey-suzanne ]]
 * [[ Plane | Inputs#plane ]]
 * [[ Torus | Inputs#torus ]]
 * [[ UV Sphere | Inputs#uv-sphere ]]
@@ -177,7 +177,7 @@ Nodes
 * [[ Select Multi-Loop | Selection#select-multi-loop ]]
 * [[ Select Next Item | Selection#select-next-item ]]
 * [[ Select Non-manifold | Selection#select-non-manifold ]]
-* [[ Select Nth (Checker Deselect) | Selection#select-nth-(checker-deselect) ]]
+* [[ Select Nth (Checker Deselect) | Selection#select-nth-checker-deselect ]]
 * [[ Select Previous Item | Selection#select-previous-item ]]
 * [[ Select Random | Selection#select-random ]]
 * [[ Select Region Boundary | Selection#select-region-boundary ]]
