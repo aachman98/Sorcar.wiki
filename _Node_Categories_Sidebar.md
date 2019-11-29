@@ -1,7 +1,6 @@
 [[Home]]
-<details><summary> Nodes </summary>
-<p>
 
+##### Nodes
 * [[Component Operators]]
 * [[Constants]]
 * [[Deletion]]
@@ -13,6 +12,3 @@
 * [[Settings]]
 * [[Transform]]
 * [[Utilities]]
-
-</p>
-</details>
