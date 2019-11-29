@@ -2,8 +2,8 @@
 <details><summary> Nodes </summary>
 <p>
 
-* Component Operators
-* Constants
+* [[Component Operators]]
+* [[Constants]]
 * Deletion
 * Flow Control
 * Inputs
