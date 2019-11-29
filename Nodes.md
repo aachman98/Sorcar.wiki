@@ -1,7 +1,6 @@
 Nodes
 ---
 
-
 * Component Operators
 * Constants
 * Deletion
@@ -13,6 +12,3 @@ Nodes
 * Settings
 * Transform
 * Utilities
-
-
-***
