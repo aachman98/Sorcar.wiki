@@ -1,47 +1,47 @@
 # Append String
-_Needs Description_
+_Needs description_
 
 # Boolean Operation
-_Needs Description_
+_Needs description_
 
 # Break Vector
-_Needs Description_
+_Needs description_
 
 # Clamp
-_Needs Description_
+_Needs description_
 
 # Comparison Operation
-_Needs Description_
+_Needs description_
 
 # Component Info
-_Needs Description_
+_Needs description_
 
 # Custom Python Script
-_Needs Description_
+_Needs description_
 
 # Get Array Element
-_Needs Description_
+_Needs description_
 
 # Make Array
-_Needs Description_
+_Needs description_
 
 # Map Range
-_Needs Description_
+_Needs description_
 
 # Maths Operation
-_Needs Description_
+_Needs description_
 
 # Object Info
-_Needs Description_
+_Needs description_
 
 # Print
-_Needs Description_
+_Needs description_
 
 # Scene Info
-_Needs Description_
+_Needs description_
 
 # Trigonometric Operation
-_Needs Description_
+_Needs description_
 
 # Vector Operation
-_Needs Description_
+_Needs description_
