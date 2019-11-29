@@ -1,6 +1,8 @@
 [[Home]]
 
-#### Nodes
+[[Getting started]]
+
+Nodes
 <details><summary> [[Component Operators]] </summary>
 
 * Add Edge/Face
