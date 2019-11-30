@@ -1,5 +1,6 @@
 # Delete
 ![1](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Deletion/QQ%E6%88%AA%E5%9B%BE20191130125016.png)
+![11](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Deletion/QQ%E6%88%AA%E5%9B%BE20191130130507.png)
 _Needs description_
 
 # Delete Edge Loop
