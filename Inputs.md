@@ -1,9 +1,11 @@
 # Circle
 ![1](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133710.png)
+![13](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/13.png)
 _Needs description_
 
 # Cone
 ![2](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133720.png)
+![14](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/14.png)
 _Needs description_
 
 # Cube
@@ -16,6 +18,7 @@ _Needs description_
 
 # Cylinder
 ![5](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133736.png)
+![15](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/15.png)
 _Needs description_
 
 # Grid
@@ -40,6 +43,7 @@ _Needs description_
 
 # Torus
 ![11](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133814.png)
+![16](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/16.png)
 _Needs description_
 
 # UV Sphere
