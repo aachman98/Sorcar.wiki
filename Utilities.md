@@ -1,6 +1,21 @@
 # Append String
 ![1](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Utilities/QQ%E6%88%AA%E5%9B%BE20191130140354.png)
-_Needs description_
+<br/>Appends or concatenates two input strings.
+
+### Inputs
+
+|Socket|Type|Description
+|---|---|---|
+|A|[String](https://google.com)|1st string data|
+|B|[String](https://google.com)|2st string data|
+
+### Outputs
+
+|Socket|Type|Description
+|---|---|---|
+|Value|[String](https://google.com)|Concatenated string data|
+
+## Example
 
 # Boolean Operation
 ![2](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Utilities/QQ%E6%88%AA%E5%9B%BE20191130140404.png)
