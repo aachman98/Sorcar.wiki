@@ -229,3 +229,16 @@ Nodes
 * [[ Vector Operation | Utilities#vector-operation ]]
 
 </details>
+
+Sockets
+
+* [[ Array | Sockets#array ]]
+* [[ Array Placeholder | Sockets#array-placeholder ]]
+* [[ Bool | Sockets#bool ]]
+* [[ Info | Sockets#info ]]
+* [[ Number | Sockets#number ]]
+* [[ Object | Sockets#object ]]
+* [[ Selection Type | Sockets#selection-type ]]
+* [[ String | Sockets#string ]]
+* [[ Universal | Sockets#universal ]]
+* [[ Vector | Sockets#vector ]]
