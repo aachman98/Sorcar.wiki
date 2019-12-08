@@ -4,7 +4,12 @@ _Needs description_
 
 # Bevel Modifier
 ![2](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Modifiers/QQ%E6%88%AA%E5%9B%BE20191130143051.png)
-_Needs description_
+
+
+
+
+#### *Note:* 
+It's an easy way add Procedural material to bevel when material Parameter >= 0.
 
 # Boolean Modifier
 ![3](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Modifiers/QQ%E6%88%AA%E5%9B%BE20191130143100.png)
