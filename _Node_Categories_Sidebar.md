@@ -1,4 +1,4 @@
-[[ Home ]]
+### [[ Home ]]
 
 [[ Getting started ]]
 
@@ -8,7 +8,7 @@
 
 ---
 
-Nodes
+### Nodes
 <details><summary> [[ Component Operators ]] </summary>
 
 * [[ Add Edge/Face | Component Operators#add-edgeface ]]
@@ -230,7 +230,9 @@ Nodes
 
 </details>
 
-Sockets
+---
+
+### Sockets
 
 * [[ Array | Sockets#array ]]
 * [[ Array Placeholder | Sockets#array-placeholder ]]
