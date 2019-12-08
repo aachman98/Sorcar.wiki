@@ -1,4 +1,5 @@
 # Append String
+
 ![1](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Utilities/QQ%E6%88%AA%E5%9B%BE20191130140354.png)
 <br/>Appends or concatenates two input strings.
 
@@ -6,14 +7,14 @@
 
 |Socket|Type|Description
 |---|---|---|
-|A|[String](https://google.com)|1st string data|
-|B|[String](https://google.com)|2st string data|
+|A|[[String\|Sockets#string]]|1st string data|
+|B|[[String\|Sockets#string]]|2st string data|
 
 ### Outputs
 
 |Socket|Type|Description
 |---|---|---|
-|Value|[String](https://google.com)|Concatenated string data|
+|Value|[[String\|Sockets#string]]|Concatenated string data|
 
 ## Example
 
