@@ -244,3 +244,7 @@
 * [[ String | Sockets#string ]]
 * [[ Universal | Sockets#universal ]]
 * [[ Vector | Sockets#vector ]]
+
+---
+
+#### [[ Developer's Guide | Developer's-Guide ]]
