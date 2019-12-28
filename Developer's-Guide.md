@@ -23,7 +23,7 @@
 `from .._base.node_base import ScNode`  
 `from .._base.node_<category> import Sc<Category>Node`
     > Sorcar's base classes include methods to execute the node and manage input & output socket values. They also create a suitable environment (correct object selection, mode, etc.) before executing. For more information on base categories, look at .../Sorcar/nodes/_base/ directory.
-3. Create a class (having the same name as the file) which inherits from __Node__ and __ScObjectOperatorNode__  
+3. Create a class (having the same name as the file) which inherits from __Node__ and __Sc<Category>Node__  
 `class Sc<ShortName>(Node, Sc<Category>Node):`
 4. Set attributes __bl_idname__ and __bl_label__  
 `bl_idname = "Sc<ShortName>"`  
