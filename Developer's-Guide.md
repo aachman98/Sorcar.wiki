@@ -6,7 +6,7 @@
 
 1. Navigate to __\<Sorcar dir\>/nodes/\<category\>__
 
-    > .../Sorcar/nodes/object_operators in this case.
+    > [.../Sorcar/nodes/object_operators](https://github.com/aachman98/Sorcar/tree/master/nodes/object_operators) in this case.
 
 ![File Structure](https://raw.githubusercontent.com/aachman98/sc-img-data/master/wiki/dev1/sc_dev_1.png)
 
@@ -22,7 +22,7 @@
 `from bpy.types import Node`  
 `from .._base.node_base import ScNode`  
 `from .._base.node_<category> import Sc<Category>Node`
-    > Sorcar's base classes include methods to execute the node and manage input & output socket values. They also create a suitable environment (correct object selection, mode, etc.) before executing. For more information on base categories, look at .../Sorcar/nodes/_base/ directory.
+    > Sorcar's base classes include methods to execute the node and manage input & output socket values. They also create a suitable environment (correct object selection, mode, etc.) before executing. For more information on base categories, look at [.../Sorcar/nodes/_base/](https://github.com/aachman98/Sorcar/tree/master/nodes/_base) directory.
 3. Create a class (having the same name as the file) which inherits from __Node__ and __Sc\<Category\>Node__  
 `class Sc<ShortName>(Node, Sc<Category>Node):`
 4. Set attributes __bl_idname__ and __bl_label__  
@@ -46,7 +46,7 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
 
 ## Adding inputs & output sockets
 
-> Let us add two input sockets of different types and one output socket. For more information on available socket types in sorcar, see .../Sorcar/sockets/ directory.
+> Let us add two input sockets of different types and one output socket. For more information on available socket types in sorcar, see [.../Sorcar/sockets/](https://github.com/aachman98/Sorcar/tree/master/sockets) directory.
 
 1. Override function __init(self)__  
 `def init(self):`
