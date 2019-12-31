@@ -44,7 +44,7 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
 !["Add Node" menu](https://raw.githubusercontent.com/aachman98/sc-img-data/master/wiki/dev1/sc_dev_2_2.png)
 ![Basic structure of node](https://raw.githubusercontent.com/aachman98/sc-img-data/master/wiki/dev1/sc_dev_2_1.png)
 
-## Adding inputs & output sockets
+## Adding input & output sockets
 
 > Let us add two input sockets of different types and one output socket. For more information on available socket types in sorcar, see [.../Sorcar/sockets/](https://github.com/aachman98/Sorcar/tree/master/sockets) directory.
 
@@ -92,6 +92,8 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
 
     > https://docs.blender.org/api/current/bpy.types.NodeOutputs.html#bpy.types.NodeOutputs.new
 
+![Output socket](https://raw.githubusercontent.com/aachman98/sc-img-data/master/wiki/dev1/sc_dev_5.png)
+
 ```
     in_factor: FloatProperty(default=2.0, min=0.0, update=ScNode.update_value)
 
@@ -101,8 +103,6 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
         self.inputs.new("ScNodeSocketNumber", "Factor").init("in_factor", True)
         self.outputs.new("ScNodeSocketNumber", "Factor")
 ```
-
-![Output socket](https://raw.githubusercontent.com/aachman98/sc-img-data/master/wiki/dev1/sc_dev_5.png)
 
 ## Configuring error conditions
 
@@ -164,7 +164,7 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
 4. Return the dictionary  
 `return out`
 
-> Since we only have one custom output pin, we will access the "Multiplier" boolean input value again, check if we need to multiply the default value (i.e 10) by the "Factor" input value and set it to the output socket for further use.
+> Since we only have one custom output socket, we will access the "Multiplier" boolean input value again, check if we need to multiply the default value (i.e 10) by the "Factor" input value and set it to the output socket for further use.
 
 ```
     def post_execute(self):
@@ -191,6 +191,6 @@ class ScDisplaceUp(Node, ScObjectOperatorNode):
   - String, Enum --> String socket
   - Array (of size 3), Vector --> Vector socket
 - Since the whole node network is re-evaluated on any value change, it is crucial to optimise as much as possible to reduce processing time (higher FPS)
-- Use bpy inbuilt functions wherever possible rather than writing your custom implementation.
+- Use _bpy.ops_ inbuilt functions wherever possible rather than writing your custom implementation.
 - These functions are provided for the convenience of the developer. You can create your own functions as well. Make sure that the flow of execution doesn't get affected:  
 ...<-[output<-node<-input]<-__[output<-node<-input]__<-[output<-node<-input]<-...
