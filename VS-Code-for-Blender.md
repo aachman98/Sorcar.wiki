@@ -17,21 +17,25 @@
 2. `python -m pip install --upgrade pip`
 3. `python -m pip install flask`
 
-3. if you have proxy and download slow like me,you can add `--proxy http://IP:port/` :
-4. `python -m pip install --upgrade pip --proxy http://127.0.0.1:50000/`
+4. if you have proxy and download slow like me,you can add `--proxy http://IP:port/` :
+5. `python -m pip install --upgrade pip --proxy http://127.0.0.1:50000/`
+6. (my ptvsd not work before, I install new python and also have same problem:always install fail.Final I solve it, it need vscode point to path.)
 
 # VSCODE setting
 1. Find Setting(ctrl+,) then serch your python path and ptvsd path:
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/12.png)
 
 2. paste they:
+> my ptvsd path:`C:\Users\Administrator\AppData\Local\Programs\Python\Python38\Lib\site-packages`
+
+> my python path:`C:\Users\Administrator\AppData\Local\Programs\Python\Python38`
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/13.png)
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/14.png)
 
-3. Don't forget download python EXTENSIONS:
+3. Don't forget download python EXTENSIONS and other:
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/15.png)
 
 4. `Ctrl shift p` to run and setting your blender path:
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/16.png)
 
-5.if no work ,you maybe download package in cmd like ptvsd flask
+5.if no work and can't download package in vscode,you maybe download package in cmd like upper.
