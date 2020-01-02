@@ -1,0 +1,37 @@
+# Download and ready:Visual Studio Code for Blender
+1. download VS Code, python and the Blender Development EXTENSIONS in VS Code. 
+2. You can watching this video https://www.youtube.com/watch?v=q06-hER7Y1Q
+> [![Blender 2.8 Python Addons with VSCode](https://i.ytimg.com/vi/q06-hER7Y1Q/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLDF2G-gJ3OF0n5gzogPqXQSIhYFkA)](https://www.youtube.com/watch?v=q06-hER7Y1Q)
+
+# python Setting and remember(copy) your python path
+## set python path or copy path
+![sorry, my pc language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/1.png)
+1. Right-click 'My Computer'.
+2. Select 'Properties' at the bottom of the Context Menu.
+3. Select 'Advanced system settings'
+4. Click 'Environment Variables...' in the Advanced Tab.
+5. Under 'System Variables': Click Edit.
+
+## download ptvsd and flask in cmd
+1. run cmd(Administrator),then input:
+2. `python -m pip install --upgrade pip`
+3. `python -m pip install flask`
+
+3. if you have proxy and download slow like me,you can add `--proxy http://IP:port/` :
+4. `python -m pip install --upgrade pip --proxy http://127.0.0.1:50000/`
+
+# VSCODE setting
+1. Find Setting(ctrl+,) then serch your python path and ptvsd path:
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/12.png)
+
+2. paste they:
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/13.png)
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/14.png)
+
+3. Don't forget download python EXTENSIONS:
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/15.png)
+
+4. `Ctrl shift p` to run and setting your blender path:
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/16.png)
+
+5.if no work ,you maybe download package in cmd like ptvsd flask
