@@ -248,3 +248,4 @@
 ---
 
 #### [[ Developer's Guide | Developer's-Guide ]]
+#### [[ VS Code for Blender | VS-Code-for-Blender ]]
