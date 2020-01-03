@@ -16,10 +16,16 @@
 1. run cmd(Administrator),then input:
 2. `python -m pip install --upgrade pip`
 3. `python -m pip install flask`
+4. `pip install ptvsd --upgrade`
+5. install they Then `Lib\site-packages` like this
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/99.png)
 
-4. if you have proxy and download slow like me,you can add `--proxy http://IP:port/` :
-5. `python -m pip install --upgrade pip --proxy http://127.0.0.1:50000/`
-6. (my ptvsd not work before, I install new python and also have same problem:always install fail.Final I solve it, it need vscode point to path.)
+6. if you have proxy and download slow like me,you can add `--proxy http://IP:port/` :
+7. `python -m pip install --upgrade pip --proxy http://127.0.0.1:50000/`
+8. The next chapter is vs code setting(my ptvsd not work before, I install new python and also have same problem:always install fail.Final I solve it, it need vscode point to path.)
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/44.png)
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/88.png)
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/22.png)
 
 # VSCODE setting
 1. Find Setting(ctrl+,) then serch your python path and ptvsd path:
@@ -35,7 +41,11 @@
 3. Don't forget download python EXTENSIONS and other:
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/15.png)
 
-4. `Ctrl shift p` to run and setting your blender path:
+4. Drag your add-on or folder to VS Code，`Ctrl shift p` to run and setting your blender path:
 > ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/16.png)
 
-5.if no work and can't download package in vscode,you maybe download package in cmd like upper.
+5.if no work and can't auto download package in vscode,you maybe download package in cmd again like upper chapter.
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/55.png)
+
+### MY EXTENSIONS (Install EXTENSIONS you like and enjoy it):
+> ![sorry, my language](https://github.com/huiyao8761380/SCimages/blob/master/vscode%20for%20blender/00.png)
