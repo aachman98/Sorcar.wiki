@@ -342,6 +342,35 @@ Returns info about current scene.
 
 ## Example
 
+# Set Variable
+
+![GetVariable](https://i.ibb.co/2YnNdnm/SetVar.png)
+
+Sets a variable for fetching later, identified by it's name.
+
+### Inputs
+
+|Socket|Type|Description
+|---|---|---|
+|NodeTree|[[String]]|Graph the variable belongs to|
+|In|[[Universal\|Sockets#universal]]|Input Value to be stored 
+|Name|[[String]]|Variable name|
+|Value|[[Universal\|Sockets#universal]]|Input Value to be stored
+
+*Note* Both In and Value must be set to store the variable's value
+
+
+### Outputs
+
+|Socket|Type|Description
+|---|---|---|
+|Out|[[Universal\|Sockets#universal]]|Variable value|
+|Value|[[Universal\|Sockets#universal]]|Variable value|
+
+## Example
+
+(https://i.ibb.co/hVfPv2c/Set-Variable.png)
+
 # Trigonometric Operation
 
 ![Trigonometric Operation](https://raw.githubusercontent.com/huiyao8761380/SCimages/master/Nodes/Utilities/QQ%E6%88%AA%E5%9B%BE20191130140545.png)
