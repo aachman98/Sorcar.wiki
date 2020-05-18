@@ -171,6 +171,29 @@ Returns the element at the index in the input array.
 
 ## Example
 
+
+# Get Variable
+
+![GetVariable](https://raw.githubusercontent.com/huiyao8761380/SCimages/master/Nodes/Utilities/uploadImageHere.png)
+
+Fetches a previously stored variable, identified by it's name.
+
+### Inputs
+
+|Socket|Type|Description
+|---|---|---|
+|NodeTree|[[String]]|Graph to fetch the variable from|
+|Name|[[String]]|Variable name|
+
+
+### Outputs
+
+|Socket|Type|Description
+|---|---|---|
+|Out|[[Number\|Sockets#number]]|Variable value|
+
+## Example
+
 # Make Array
 
 ![Make Array](https://raw.githubusercontent.com/huiyao8761380/SCimages/master/Nodes/Utilities/QQ%E6%88%AA%E5%9B%BE20191130140442.png)
