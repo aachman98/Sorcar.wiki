@@ -176,7 +176,7 @@ Returns the element at the index in the input array.
 
 ![GetVariable](https://raw.githubusercontent.com/huiyao8761380/SCimages/master/Nodes/Utilities/uploadImageHere.png)
 
-Fetches a previously stored variable, identified by it's name.
+Fetches a previously stored variable (See Set Variable Node), identified by it's name.
 
 ### Inputs
 
@@ -190,7 +190,7 @@ Fetches a previously stored variable, identified by it's name.
 
 |Socket|Type|Description
 |---|---|---|
-|Out|[[Number\|Sockets#number]]|Variable value|
+|Out|[[Universal\|Sockets#universal]]|Variable value|
 
 ## Example
 
