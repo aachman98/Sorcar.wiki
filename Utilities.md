@@ -369,7 +369,7 @@ Sets a variable for fetching later, identified by it's name.
 
 ## Example
 
-(https://i.ibb.co/hVfPv2c/Set-Variable.png)
+![Example](https://i.ibb.co/hVfPv2c/Set-Variable.png)
 
 # Trigonometric Operation
 
