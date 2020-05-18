@@ -174,7 +174,7 @@ Returns the element at the index in the input array.
 
 # Get Variable
 
-![GetVariable](https://ibb.co/3Cv13nQ)
+![GetVariable](https://i.ibb.co/HHC7Sj3/GetVar.png)
 
 Fetches a previously stored variable (See Set Variable Node), identified by it's name.
 
