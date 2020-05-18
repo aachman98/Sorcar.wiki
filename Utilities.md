@@ -174,7 +174,7 @@ Returns the element at the index in the input array.
 
 # Get Variable
 
-![GetVariable](https://raw.githubusercontent.com/huiyao8761380/SCimages/master/Nodes/Utilities/uploadImageHere.png)
+![GetVariable](https://ibb.co/3Cv13nQ)
 
 Fetches a previously stored variable (See Set Variable Node), identified by it's name.
 
