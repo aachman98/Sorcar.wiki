@@ -39,7 +39,16 @@ _Needs description_
 
 # Plane
 ![10](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133807.png)
-_Needs description_
+
+Creates a plane object
+
+Name: you can name the object
+
+Generate UV: If checked, a UV map will be generated for the object.
+
+Size: Set the size of all sides of the plane.
+
+Example:
 
 # Torus
 ![11](https://github.com/huiyao8761380/SCimages/blob/master/Nodes/Inputs/QQ%E6%88%AA%E5%9B%BE20191130133814.png)
